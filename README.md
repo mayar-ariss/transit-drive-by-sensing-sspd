@@ -1,4 +1,4 @@
-# Drive-by sensing with Amsterdam's transit network
+# Drive-by sensing coverage on Amsterdam's transit network: route redundancy by symmetric segment-path distance
 
 Code and data for the paper:
 
@@ -7,7 +7,7 @@ Code and data for the paper:
 > *Transportation Research Record* 2678(11), 2060–2074 (2024).
 > [doi:10.1177/03611981241247051](https://doi.org/10.1177/03611981241247051)
 
-The paper looks at how sensors mounted on Amsterdam's buses and trams can cover the city in space and time, and how to pick the set of lines that gives the best coverage with the fewest vehicles. This repository holds the notebooks used to compare transit routes and map their coverage.
+The paper looks at how sensors mounted on Amsterdam's buses and trams can cover the city in space and time, and how to pick the set of lines that gives the best coverage with the fewest vehicles. Two routes that run along the same streets sample the same places, so a second vehicle on an overlapping route adds little coverage. This repository holds the two analyses behind that selection: route redundancy, measured as the pairwise symmetric segment-path distance (SSPD; Besse et al., 2016) between bus trajectories, where a small distance means heavily overlapping routes; and sampling frequency, measured as the number of tram lines that traverse each network link.
 
 The version used for the paper is tagged [`v1.0`](https://github.com/mayar-ariss/MIT.Sensing-Optimisation-AMS/releases/tag/v1.0).
 
@@ -34,6 +34,10 @@ pip install -r requirements.txt
 ```
 
 `traj_dist`, which computes the trajectory distances, is not maintained on PyPI for recent Python versions. Install it from [its GitHub repository](https://github.com/bguillouet/traj-dist) in a Python 3.8 environment; it needs Cython and a C compiler.
+
+## Reference
+
+Besse, P. C., Guillouet, B., Loubes, J.-M. and Royer, F. (2016). Review and perspective for distance-based clustering of vehicle trajectories. IEEE Transactions on Intelligent Transportation Systems 17(11), 3306–3317. doi:[10.1109/TITS.2016.2547641](https://doi.org/10.1109/TITS.2016.2547641)
 
 ## Citation
 
