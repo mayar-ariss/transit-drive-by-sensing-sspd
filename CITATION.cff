@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the paper below."
-title: "MIT.Sensing-Optimisation-AMS"
+title: "transit-drive-by-sensing-sspd"
 type: software
 authors:
   - family-names: Ariss
     given-names: Mayar
 license: MIT
 version: "1.0"
-repository-code: "https://github.com/mayar-ariss/MIT.Sensing-Optimisation-AMS"
+repository-code: "https://github.com/mayar-ariss/transit-drive-by-sensing-sspd"
 preferred-citation:
   type: article
   title: "Drive-by Environmental Sensing Strategy to Reach Optimal and Continuous Spatio-Temporal Coverage Using Local Transit Network"
